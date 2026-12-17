@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: project-flow-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /swagger-ui.html
+    envVars:
+      - key: DB_URL
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JSON_DIRECTORY
+        value: /app/seed-data
+      - key: JSON_IMPORT_ENABLED
+        value: "true"

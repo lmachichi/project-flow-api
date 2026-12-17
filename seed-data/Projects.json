@@ -1,0 +1,210 @@
+[
+  {
+    "Id": 76,
+    "Name": "Maintenance informatique",
+    "Description": "Lmachichi.co.br/shop Lmachichi.runasp.net/shop\nVende accesoire e material informatique so mesmo landing page so pra fez clients e como squizepage",
+    "CreatedDate": "2026-05-08 15:13:21.2235270",
+    "CategoryId": 62,
+    "UpdatedDate": "2026-06-28 14:30:58.5505410"
+  },
+  {
+    "Id": 81,
+    "Name": "Developement et Hebergement Web avec CI/CD",
+    "Description": "Lmachichi.co.br / Lmachichi.runasp.net",
+    "CreatedDate": "2026-05-08 15:24:49.1297662",
+    "CategoryId": 62,
+    "UpdatedDate": "2026-06-28 14:29:30.6804528"
+  },
+  {
+    "Id": 83,
+    "Name": "Automation n8n",
+    "Description": "Lmachichi.co.br/ai Lmachichi.runasp.net/ai\n\nAppwork, freelancer, fiver, mostakil, khamsat, brasil platforms ",
+    "CreatedDate": "2026-05-08 15:38:09.0527283",
+    "CategoryId": 62,
+    "UpdatedDate": "2026-06-28 14:30:24.8897442"
+  },
+  {
+    "Id": 131,
+    "Name": "Facebook",
+    "Description": null,
+    "CreatedDate": "2026-05-20 16:11:32.5207173",
+    "CategoryId": 79,
+    "UpdatedDate": "2026-05-20 16:11:32.5207233"
+  },
+  {
+    "Id": 132,
+    "Name": "Gmail",
+    "Description": null,
+    "CreatedDate": "2026-05-20 16:19:07.6026975",
+    "CategoryId": 79,
+    "UpdatedDate": "2026-05-20 16:19:07.6027013"
+  },
+  {
+    "Id": 154,
+    "Name": "Hoje",
+    "Description": null,
+    "CreatedDate": "2026-06-23 11:17:16.5119837",
+    "CategoryId": 53,
+    "UpdatedDate": "2026-06-23 11:17:16.5119877"
+  },
+  {
+    "Id": 155,
+    "Name": "Afiliaçãos",
+    "Description": null,
+    "CreatedDate": "2026-06-28 14:33:12.3924021",
+    "CategoryId": 62,
+    "UpdatedDate": "2026-06-28 14:38:01.4946499"
+  },
+  {
+    "Id": 156,
+    "Name": "Memos",
+    "Description": null,
+    "CreatedDate": "2026-07-01 12:38:58.6143085",
+    "CategoryId": 53,
+    "UpdatedDate": "2026-07-01 12:38:58.6143128"
+  },
+  {
+    "Id": 158,
+    "Name": "Esse Mes",
+    "Description": "To Mes",
+    "CreatedDate": "2026-08-18 05:51:59.6538497",
+    "CategoryId": 53,
+    "UpdatedDate": "2026-08-18 09:17:21.1037080"
+  },
+  {
+    "Id": 159,
+    "Name": "Mercado livres/shopi/ticktock",
+    "Description": null,
+    "CreatedDate": "2026-09-23 08:47:21.5408860",
+    "CategoryId": 62,
+    "UpdatedDate": "2026-11-26 10:36:51.0231236"
+  },
+  {
+    "Id": 167,
+    "Name": "Amanha",
+    "Description": null,
+    "CreatedDate": "2026-11-26 10:48:34.7578975",
+    "CategoryId": 53,
+    "UpdatedDate": "2026-11-26 10:48:34.7579413"
+  },
+  {
+    "Id": 168,
+    "Name": "Esse semana",
+    "Description": null,
+    "CreatedDate": "2026-11-26 10:48:44.6826776",
+    "CategoryId": 53,
+    "UpdatedDate": "2026-11-26 10:48:44.6826824"
+  },
+  {
+    "Id": 178,
+    "Name": "1- Gitbube.io/la-biblioteca/CV/Portfolio",
+    "Description": "2 modules sim auth avec 1 Database\n",
+    "CreatedDate": "2026-12-02 00:46:01.8266932",
+    "CategoryId": 34,
+    "UpdatedDate": "2026-12-02 01:22:55.5314473"
+  },
+  {
+    "Id": 180,
+    "Name": "\uD83D\uDCCC 2- Admin/PassPort/Passwords",
+    "Description": "1 databases with authentication \n\nproducts = Modules + Password = website - Accountes=email / tel == password == Name == description \n\nModule Auth Core / Platfom + products = Modules + Passwords = website - Accountes=email / tel == pass ",
+    "CreatedDate": "2026-12-02 00:53:58.3620832",
+    "CategoryId": 34,
+    "UpdatedDate": "2026-12-02 01:22:26.4766400"
+  },
+  {
+    "Id": 181,
+    "Name": "3- Owner/CRM/Services/Support",
+    "Description": "",
+    "CreatedDate": "2026-12-02 00:58:30.5153491",
+    "CategoryId": 34,
+    "UpdatedDate": "2026-12-02 01:21:26.1816829"
+  },
+  {
+    "Id": 182,
+    "Name": "4- Admin/owner/ERP/Project-Flow | Module",
+    "Description": "",
+    "CreatedDate": "2026-12-02 01:06:57.9844425",
+    "CategoryId": 34,
+    "UpdatedDate": "2026-12-02 01:20:58.4605228"
+  },
+  {
+    "Id": 183,
+    "Name": "5 -Admin/owner/Cash-Flow FinTech module",
+    "Description": null,
+    "CreatedDate": "2026-12-02 01:09:25.3579926",
+    "CategoryId": 34,
+    "UpdatedDate": "2026-12-02 01:09:25.3579964"
+  },
+  {
+    "Id": 184,
+    "Name": "6- Android App Cash-Flow",
+    "Description": null,
+    "CreatedDate": "2026-12-02 01:11:27.5236189",
+    "CategoryId": 34,
+    "UpdatedDate": "2026-12-02 01:11:38.6523914"
+  },
+  {
+    "Id": 185,
+    "Name": "7- Réservation Pay Saas :  Agendamento pra Cotch, psicólogo, Spa, Advogado, escola , academia autre project ",
+    "Description": "Clean Architecture + CQRS + MediatR, prêt pour un SaaS scalable.",
+    "CreatedDate": "2026-12-02 01:13:37.9100401",
+    "CategoryId": 34,
+    "UpdatedDate": "2026-12-02 01:20:30.1586584"
+  },
+  {
+    "Id": 186,
+    "Name": "8- AI Conversation Analyzer (SaaS) architecture senior",
+    "Description": "",
+    "CreatedDate": "2026-12-02 01:14:46.0948880",
+    "CategoryId": 34,
+    "UpdatedDate": "2026-12-02 01:20:02.2827996"
+  },
+  {
+    "Id": 187,
+    "Name": "9- Ai whatsapp Pix Payment pra todo servico",
+    "Description": "Open finnance APIs",
+    "CreatedDate": "2026-12-02 01:16:26.5737444",
+    "CategoryId": 34,
+    "UpdatedDate": "2026-12-02 01:16:26.5737483"
+  },
+  {
+    "Id": 188,
+    "Name": "10- Cupom Api QRCode",
+    "Description": null,
+    "CreatedDate": "2026-12-02 01:17:17.1389161",
+    "CategoryId": 34,
+    "UpdatedDate": "2026-12-02 01:17:17.1389247"
+  },
+  {
+    "Id": 189,
+    "Name": "11- Ligado App",
+    "Description": "no bau 3 lados  Ligado QC de entregador por entrgadro Disponible no PlayStore",
+    "CreatedDate": "2026-12-02 01:18:31.4975631",
+    "CategoryId": 34,
+    "UpdatedDate": "2026-12-02 01:18:31.4975690"
+  },
+  {
+    "Id": 190,
+    "Name": "12- Notification api antes 1 parada ou 2 de onibus",
+    "Description": null,
+    "CreatedDate": "2026-12-02 01:19:19.2832881",
+    "CategoryId": 34,
+    "UpdatedDate": "2026-12-02 01:19:19.2832923"
+  },
+  {
+    "Id": 191,
+    "Name": "13- Comparateur de cerveja /api/admin/comparator  ",
+    "Description": "Function Preco De Serveja 1ML => multiple x tamanho / Preco Metric In / out In page sozinha entre data receive resulata Project:72",
+    "CreatedDate": "2026-12-02 01:43:58.2873304",
+    "CategoryId": 34,
+    "UpdatedDate": "2026-12-02 01:43:58.2873369"
+  },
+  {
+    "Id": 192,
+    "Name": "DataManager",
+    "Description": "- With Grip sans relations tipo Execel\n- ou bien selement ici",
+    "CreatedDate": "2026-12-02 04:11:46.7412680",
+    "CategoryId": 86,
+    "UpdatedDate": "2026-12-02 04:26:51.2987620"
+  }
+]

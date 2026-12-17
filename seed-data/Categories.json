@@ -1,0 +1,42 @@
+[
+  {
+    "Id": 34,
+    "Name": "SaaS",
+    "Description": "SaaS",
+    "CreatedDate": "2026-03-08 15:44:59.4491573",
+    "UpdatedDate": "2026-11-29 23:37:10.0053293",
+    "GroupId": 7
+  },
+  {
+    "Id": 53,
+    "Name": "Todo",
+    "Description": null,
+    "CreatedDate": "2026-03-20 18:14:36.7789634",
+    "UpdatedDate": "2026-12-02 00:17:09.7425970",
+    "GroupId": 7
+  },
+  {
+    "Id": 62,
+    "Name": "Services",
+    "Description": null,
+    "CreatedDate": "2026-05-08 15:12:39.9604311",
+    "UpdatedDate": "2026-12-02 00:15:38.8670259",
+    "GroupId": 7
+  },
+  {
+    "Id": 79,
+    "Name": "Accounts",
+    "Description": "Social Media",
+    "CreatedDate": "2026-05-20 16:09:44.2144976",
+    "UpdatedDate": "2026-12-02 00:15:53.2727855",
+    "GroupId": 7
+  },
+  {
+    "Id": 86,
+    "Name": "Data",
+    "Description": null,
+    "CreatedDate": "2026-12-02 04:25:06.7996390",
+    "UpdatedDate": "2026-12-02 04:25:06.7996428",
+    "GroupId": 7
+  }
+]

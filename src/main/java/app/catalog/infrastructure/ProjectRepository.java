@@ -1,0 +1,2 @@
+package app.catalog.infrastructure;import org.springframework.data.domain.*;import org.springframework.data.jpa.repository.*;import org.springframework.data.repository.query.Param;
+public interface ProjectRepository extends JpaRepository<ProjectEntity,Long>{@Query("select p from ProjectEntity p where lower(p.name) like lower(concat('%',:q,'%')) or lower(coalesce(p.description,'')) like lower(concat('%',:q,'%'))")Page<ProjectEntity> search(@Param("q")String q,Pageable pageable);}
