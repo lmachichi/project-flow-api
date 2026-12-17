@@ -1,4 +1,4 @@
-# Architecture de Project-Flow-Api okok
+# Architecture de Project-Flow-Api ok
 
 Project-Flow-Api est un **monolithe modulaire** : une seule application Spring Boot, un seul déploiement et une base de données partagée, découpés en modules fonctionnels avec des responsabilités et des frontières explicites.
 
