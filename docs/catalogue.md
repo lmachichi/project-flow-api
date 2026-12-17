@@ -2,7 +2,7 @@
 
 ## Objectif
 
-Le module Catalogue expose les données de groupes, catégories et projets de Project-Flow. Il permet de consulter les listes avec pagination et de rechercher des projets par nom ou description.
+Le module Catalogue expose les données de groupes, catégories et projets de Project-Flow-Api. Il permet de consulter les listes avec pagination et de rechercher des projets par nom ou description.
 
 Le module est une partie du monolithe modulaire : il partage le même processus Spring Boot et la même base MySQL/MariaDB, tout en gardant ses modèles et repositories dans son propre espace fonctionnel.
 

@@ -16,7 +16,7 @@ public class OpenApiConfig {
     @Bean
     OpenAPI projectFlowOpenApi() {
         return new OpenAPI()
-            .info(new Info().title("Project-Flow API").version("v1")
+            .info(new Info().title("Project-Flow-Api").version("v1")
                 .description("API de gestion de projets protégée par un token JWT Bearer."))
             .components(new Components().addSecuritySchemes(JWT_SCHEME,
                 new SecurityScheme().type(SecurityScheme.Type.HTTP).scheme("bearer").bearerFormat("JWT")))

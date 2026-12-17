@@ -1,11 +1,11 @@
-# Architecture de Project-Flow
+# Architecture de Project-Flow-Api okok
 
-Project-Flow est un **monolithe modulaire** : une seule application Spring Boot, un seul déploiement et une base de données partagée, découpés en modules fonctionnels avec des responsabilités et des frontières explicites.
+Project-Flow-Api est un **monolithe modulaire** : une seule application Spring Boot, un seul déploiement et une base de données partagée, découpés en modules fonctionnels avec des responsabilités et des frontières explicites.
 
 ```mermaid
 flowchart TB
   Client[Client REST / Swagger] --> API
-  subgraph Application[Application Project-Flow — un seul déploiement]
+  subgraph Application[Application Project-Flow-Api — un seul déploiement]
     API[Couche API\nHTTP · DTO · validation]
     subgraph Modules[Modules métier isolés]
       Auth[auth\nAuthentification]
